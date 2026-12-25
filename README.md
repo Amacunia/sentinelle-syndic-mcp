@@ -99,7 +99,7 @@ PRIVATE_KEY=0x... uv run examples/pay_mcp.py AA0581645
 
 - Source: Registre national d'immatriculation des copropriétés, Agence nationale de l'habitat (ANAH), published on data.gouv.fr under the Licence Ouverte 2.0 (Etalab), refreshed daily.
 - The data is declared by the managers themselves: a past end date may mean an outdated record rather than a condominium without a manager; `statut` says which case the record shows.
-- Only professional managers (companies) are named. The identity of volunteer managers is not published by the registry and is never returned. No personal data is returned or stored.
+- Only professional managers (companies) are named. The identity of volunteer managers is not published by the registry and is never returned. No personal data is returned. To count free trial calls, the service keeps a keyed fingerprint of the caller's IP address for two days at most.
 - Information only, not legal advice.
 
 ## Same author
