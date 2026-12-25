@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "fr.amacunia/france-condominium-syndic-mandate-end",
-  "title": "Sentinelle syndic FR",
-  "description": "French condominium registry: current syndic and mandate end date, by condo or by area.",
-  "version": "0.1.0",
+  "title": "France Condominium Syndic Mandate End Sentinel",
+  "description": "Who is a French condominium's syndic, and when does its mandate end? By condominium or by area.",
+  "version": "0.3.4",
   "websiteUrl": "https://syndic.amacunia.fr/",
   "repository": {
     "url": "https://github.com/Amacunia/sentinelle-syndic-mcp",
